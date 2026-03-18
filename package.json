@@ -1,0 +1,34 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest-cli/bin/jest.js --watch",
+    "dev": "node server.js",
+    "new": "nodemon server.js",
+    "lint": "eslint ."
+  },
+  "jest": {
+    "transform": {},
+    "silent": true
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@jest/globals": "^30.3.0",
+    "eslint": "^10.0.3",
+    "jest": "^30.3.0",
+    "jest-cli": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
